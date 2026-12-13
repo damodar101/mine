@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#16070d" />
+  <title>A Gift for You ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="poster" aria-label="A romantic gift">
+      <img class="portrait" src="my-photo.jpg" alt="My photo" />
+      <div class="shade"></div>
+
+      <div class="message">
+        <span>I have a</span>
+        <span>Gift For</span>
+        <span>you</span>
+      </div>
+
+      <button class="gift-area" id="openGift" type="button" aria-label="Click here to open your gift">
+        <span class="click-label">Click here</span>
+        <span class="gift-box" aria-hidden="true">
+          <span class="gift-lid"></span>
+          <span class="gift-ribbon-v"></span>
+          <span class="gift-ribbon-h"></span>
+          <span class="bow bow-left"></span>
+          <span class="bow bow-right"></span>
+          <span class="knot"></span>
+          <span class="tail tail-left"></span>
+          <span class="tail tail-right"></span>
+        </span>
+      </button>
+
+      <p class="hint">A little surprise is waiting for you ❤️</p>
+    </section>
+  </main>
+
+  <section class="video-screen" id="videoScreen" aria-hidden="true">
+    <button class="close-video" id="closeVideo" type="button" aria-label="Close video">×</button>
+    <div class="video-wrap">
+      <p class="video-heading">Just for you❤️</p>
+      <video id="giftVideo" controls playsinline preload="metadata">
+        <source src="video.mp4" type="video/mp4" />
+        Your browser does not support HTML video.
+      </video>
+      <p class="video-note">Turn your volume on for the full surprise. 🎧</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
